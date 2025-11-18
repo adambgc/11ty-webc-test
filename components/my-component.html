@@ -1,0 +1,22 @@
+<div>My custom component</div>
+
+<style>
+    my-component div {
+        background: green;
+        color: white;
+    }
+</style>
+
+<script>
+    class MyComponent extends HTMLElement {
+        constructor() {
+            super();
+        }
+
+        connectedCallback() {
+            console.log("Connected!", this);
+        }
+    }
+
+    customElements.define("my-component", MyComponent);
+</script>
